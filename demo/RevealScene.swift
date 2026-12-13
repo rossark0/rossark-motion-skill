@@ -6,7 +6,7 @@
 // `flow` of key poses plus idle life plus follow-through, so nothing ever freezes. The build is
 // a toy-like avatar seen from a little above (see `build`). Render it at 60 fps.
 //
-// The kid follows rossark-duolingo-character-style for its shapes: a 100-wide tombstone head centred on
+// The kid follows duolingo-character-style for its shapes: a 100-wide tombstone head centred on
 // (0, 0) with y growing down, pill eyes with no brows, capsule arms whose shoulders hide behind
 // the torso, circle hands, flat colours from the guide's palette.
 import SwiftUI
