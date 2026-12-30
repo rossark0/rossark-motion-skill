@@ -18,6 +18,12 @@ The animation above is drawn and animated entirely in code, with the templates i
 npx skills@latest add rossark0/rossark-motion-skill
 ```
 
+## Who made this
+
+I'm Ross. I design and build apps, and I made this because I wanted my own drawings to feel alive.
+
+I post what I'm working on at [@rossark0](https://x.com/rossark0), and my other free skills are on [rossark0.com](https://www.rossark0.com/skills). I'm also building [pluy](https://trypluy.com), which puts app founders' marketing on autopilot.
+
 ## Why use it?
 
 Agents don't animate like animators.
